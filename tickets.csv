@@ -1,0 +1,11 @@
+Ticket_ID,Subject,Description,Category
+1,App crashes,App crashes on submit,Bug Report
+2,Login error,Unable to login to account,Account Management
+3,Payment issue,Charged twice,Billing Inquiry
+4,Server down,Timeout while connecting,Technical Issue
+5,Feature request,Add dark mode,Feature Request
+6,Crash again,App crashes on profile,Bug Report
+7,Reset password,Password reset fails,Account Management
+8,Billing mismatch,Invoice incorrect,Billing Inquiry
+9,Connection issue,Server timeout error,Technical Issue
+10,New feature,Add export option,Feature Request
